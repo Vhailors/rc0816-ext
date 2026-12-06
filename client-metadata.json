@@ -1,0 +1,11 @@
+{
+  "client_id": "https://vhailors.github.io/rc0816-ext/client-metadata.json",
+  "client_id_issued_at": 1765005900,
+  "client_name": "Rc0816 Ext Probe",
+  "redirect_uris": ["http://127.0.0.1:8789/cb", "https://vhailors.github.io/rc0816-ext/callback.html"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "software_id": "rc0816-ext-probe",
+  "software_version": "1.0.0"
+}
